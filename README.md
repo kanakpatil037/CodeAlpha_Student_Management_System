@@ -1,7 +1,7 @@
 # Student Management System in C
 
 ## About the Project
-A console-based Student Management System developed using C programming as part of my CodeAlpha Virtual Internship.
+A console based Student Management System developed using C programming as part of my CodeAlpha Virtual Internship.
 
 ## Features
 - Add new student records
